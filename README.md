@@ -6,6 +6,8 @@ This entry writes a seriously upgraded one-pack instant noodle recipe to
 butter, lime and soy, with a poached egg, sliced chicken, spring onion and
 bean sprouts, plus two variations and three tips. Run `python3 main.py`
 and it writes the recipe text, then verifies the output is byte-identical
-to the source.
+to the source. The recipe lives in `main.py` as named sections (title,
+ingredients, steps, variations, tips) joined in order, with a gate check
+that the text is non-blank and within 1–1000 characters before writing.
 
 Bounty: https://make.fun/bounty/u-gentle-marten-81-one-pack-one-seriously-upgraded-7cd10af4
